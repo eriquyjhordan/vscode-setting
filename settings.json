@@ -1,0 +1,141 @@
+{
+  "editor.tabSize": 2,
+  "editor.fontSize": 14,
+  "editor.lineHeight": 24,
+  "editor.indentSize": "tabSize",
+  "editor.fontLigatures": true,
+  "editor.fontFamily": "Fira Code",
+  "javascript.updateImportsOnFileMove.enabled": "never",
+  "breadcrumbs.enabled": true,
+  "editor.parameterHints.enabled": false,
+  "typescript.updateImportsOnFileMove.enabled": "never",
+  "typescript.preferences.preferTypeOnlyAutoImports": true,
+  "explorer.confirmDragAndDrop": false,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+    "source.fixAll.stylelint": "explicit"
+  },
+  "javascript.suggest.autoImports": true,
+  "typescript.suggest.autoImports": true,
+  "editor.rulers": [
+    80,
+    120
+  ],
+  "editor.suggestSelection": "first",
+  "explorer.confirmDelete": false,
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "terminal.integrated.shell.osx": "/bin/zsh",
+  "editor.inlineSuggest.enabled": true,
+  "security.workspace.trust.untrustedFiles": "prompt",
+  "git.autofetch": true,
+  "workbench.colorTheme": "Default Light Modern",
+  "git.confirmSync": false,
+  "json.schemas": [],
+  "editor.guides.bracketPairs": true,
+  "python.linting.banditEnabled": true,
+  "explorer.compactFolders": false,
+  "git.openRepositoryInParentFolders": "never",
+  "git.ignoreRebaseWarning": true,
+  "[typescriptreact]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "console-ninja.featureSet": "Community",
+  "dart.flutterSdkPath": "/Users/jhordan/development/flutter",
+  "terminal.integrated.env.osx": {},
+  "editor.accessibilitySupport": "off",
+  "github.copilot.enable": {
+    "*": true,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "typescript": true
+  },
+  "liveServer.settings.donotShowInfoMsg": true,
+  "[prisma]": {
+    "editor.formatOnSave": true
+  },
+  "github.copilot.editor.enableAutoCompletions": true,
+  "workbench.startupEditor": "none",
+  "cSpell.userWords": [
+    "Bento",
+    "buzzmates",
+    "BUZZMATES",
+    "claude",
+    "clsx",
+    "cmdk",
+    "cnpj",
+    "CNPJ",
+    "codigos",
+    "criamus",
+    "descricao",
+    "Eriquy",
+    "fastify",
+    "fkey",
+    "hikerapi",
+    "hotspot",
+    "influencers",
+    "instagram",
+    "Jhordan",
+    "jose",
+    "lastname",
+    "legendapp",
+    "lexend",
+    "LTDA",
+    "lucide",
+    "mmkv",
+    "naorecomendavel",
+    "nativewind",
+    "nextjs",
+    "paginacampanha",
+    "pkey",
+    "preact",
+    "Pressable",
+    "qrcode",
+    "RECAPTCHA",
+    "Roboto",
+    "rocketseat",
+    "setdata",
+    "signup",
+    "sonner",
+    "springify",
+    "ssop",
+    "Supa",
+    "supabase",
+    "supabse",
+    "tabler",
+    "tailwindcss",
+    "turbopack",
+    "uuidv",
+    "webp",
+    "Whatsapp",
+    "whitelabel"
+  ],
+  "[json]": {
+    "editor.defaultFormatter": "vscode.json-language-features"
+  },
+  "terminal.integrated.fontSize": 14,
+  "tailwindCSS.experimental.classRegex": [],
+  "tailwindCSS.includeLanguages": {
+    "plaintext": "html"
+  },
+  "editor.minimap.enabled": false,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[html]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "RadonIDE.showDeviceFrame": true,
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "liveServer.settings.port": 3000,
+  "jupyter.askForKernelRestart": false,
+  "editor.unicodeHighlight.ambiguousCharacters": false,
+  "RadonIDE.panelLocation": "tab"
+}
